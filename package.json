@@ -23,7 +23,7 @@
     "client-only": "^0.0.1",
     "dompurify": "3.5.1",
     "jszip": "^3.10.2",
-    "mammoth": "^1.13.0",
+    "mammoth": "^1.13.1",
     "next": "16.5.1",
     "pdf-lib": "^1.17.1",
     "pdfjs-dist": "^6.5.438",
